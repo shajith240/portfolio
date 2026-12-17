@@ -45,3 +45,17 @@ next-env.d.ts
 
 # Downloaded design-kit reference (Figma/Sketch source, not a web asset — 374MB, keep local only)
 ndwimpgPQRiKqUcOz7t6_MacOS-11-Big-Sur/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+dist/
+build/
+.next/
+.astro/
+target/
+.gradle/
+.cache/
+test-results/
+/.env.local
